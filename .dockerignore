@@ -1,0 +1,28 @@
+# Environnement et caches du poste : l'image construit son propre .venv.
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Résultats de tests et de build
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+build/
+dist/
+
+# Git, CI et outils locaux
+.git/
+.github/
+.vscode/
+.claude/
+.DS_Store
+
+# Secrets éventuels
+.env
+.env.*
+
+# tests/ et db/ restent dans le contexte : l'image de test du TD 3 en aura besoin.
